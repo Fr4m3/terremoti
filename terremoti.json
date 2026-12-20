@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-20T17:19:30.364444+00:00",
+ "generated": "2026-12-20T21:35:14.280851+00:00",
  "windowHours": 48,
- "count": 50,
+ "count": 49,
  "maxmag": 2.8,
- "avgDepth": 14.5,
+ "avgDepth": 14.4,
  "home": {
   "lat": 43.7247258,
   "lon": 10.3802555,
@@ -11,6 +11,48 @@
  },
  "closest": 82.0,
  "events": [
+  {
+   "id": 48381152,
+   "time": "2026-12-20T20:12:33.180000",
+   "mag": 1.8,
+   "magType": "ML",
+   "place": "1 km NE Dro (TN)",
+   "depth": 12.1,
+   "lat": 45.971333,
+   "lon": 10.919333,
+   "type": "earthquake",
+   "distKm": 253.4,
+   "azimut": 9.5,
+   "dir": "N"
+  },
+  {
+   "id": 48380752,
+   "time": "2026-12-20T19:05:03.830000",
+   "mag": 1.2,
+   "magType": "ML",
+   "place": "5 km S Longi (ME)",
+   "depth": 11.3,
+   "lat": 37.980835,
+   "lon": 14.745,
+   "type": "earthquake",
+   "distKm": 736.4,
+   "azimut": 148.7,
+   "dir": "SSE"
+  },
+  {
+   "id": 48380262,
+   "time": "2026-12-20T17:30:53.470000",
+   "mag": 1.6,
+   "magType": "ML",
+   "place": "5 km SE Valtopina (PG)",
+   "depth": 10.4,
+   "lat": 43.033501,
+   "lon": 12.810667,
+   "type": "earthquake",
+   "distKm": 210.9,
+   "azimut": 110.5,
+   "dir": "ESE"
+  },
   {
    "id": 48380022,
    "time": "2026-12-20T16:56:38.060000",
@@ -654,62 +696,6 @@
    "distKm": 605.6,
    "azimut": 128.8,
    "dir": "SE"
-  },
-  {
-   "id": 48362362,
-   "time": "2026-12-18T19:41:08.190000",
-   "mag": 1.1,
-   "magType": "ML",
-   "place": "Confine Italia-Svizzera (SVIZZERA)",
-   "depth": 12.4,
-   "lat": 46.6262,
-   "lon": 10.0128,
-   "type": "earthquake",
-   "distKm": 323.9,
-   "azimut": 355.0,
-   "dir": "N"
-  },
-  {
-   "id": 48362332,
-   "time": "2026-12-18T19:32:58.560000",
-   "mag": 1.2,
-   "magType": "ML",
-   "place": "6 km E Bagno di Romagna (FC)",
-   "depth": 10.5,
-   "lat": 43.879665,
-   "lon": 12.049167,
-   "type": "earthquake",
-   "distKm": 135.0,
-   "azimut": 82.1,
-   "dir": "E"
-  },
-  {
-   "id": 48362342,
-   "time": "2026-12-18T19:32:58.210000",
-   "mag": 1.4,
-   "magType": "ML",
-   "place": "5 km W Sarsina (FC)",
-   "depth": 20.1,
-   "lat": 43.9097,
-   "lon": 12.0827,
-   "type": "earthquake",
-   "distKm": 138.1,
-   "azimut": 80.8,
-   "dir": "E"
-  },
-  {
-   "id": 48361922,
-   "time": "2026-12-18T17:39:31.580000",
-   "mag": 1.4,
-   "magType": "ML",
-   "place": "4 km E Rocca Pia (AQ)",
-   "depth": 10.1,
-   "lat": 41.9397,
-   "lon": 14.0272,
-   "type": "earthquake",
-   "distKm": 357.5,
-   "azimut": 122.5,
-   "dir": "ESE"
   }
  ]
 }
